@@ -1,0 +1,170 @@
+{
+  "customers": [
+    {
+      "accountNumber": "SB5542160852",
+      "fullName": "Sumit",
+      "email": "sumit@gmail.com",
+      "phone": "9632587411",
+      "dob": "2002-01-01",
+      "gender": "MALE",
+      "address": "Subhash Ward, Near Mahadev Mandir, Pusad Yavatmal Maharashtra India, 445204",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "445204",
+      "occupation": "Student",
+      "accountType": "SAVINGS",
+      "balance": 5499.77,
+      "password": "Abc@1234",
+      "role": "CUSTOMER",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-24T17:42:40.853Z",
+      "id": 1
+    },
+    {
+      "accountNumber": "SB5585540176",
+      "fullName": "abcd",
+      "email": "abcd@gmail.com",
+      "phone": "9632587410",
+      "dob": "2002-02-01",
+      "gender": "FEMALE",
+      "address": "Mumbai Andheri",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "456321",
+      "occupation": "Student",
+      "accountType": "SAVINGS",
+      "balance": 999540,
+      "password": "Abc@1234",
+      "role": "CUSTOMER",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-25T05:45:40.176Z",
+      "id": 2
+    }
+  ],
+  "transactions": [
+    {
+      "customerId": "1",
+      "accountNumber": "SB5542160852",
+      "customerName": "Sumit",
+      "type": "DEPOSIT",
+      "amount": 500,
+      "balanceAfter": 5500.09,
+      "description": "Cash Deposit",
+      "status": "SUCCESS",
+      "transactionDate": "2026-11-24T18:01:00.623Z",
+      "id": 1
+    },
+    {
+      "customerId": "1",
+      "accountNumber": "SB5542160852",
+      "customerName": "Sumit",
+      "type": "DEPOSIT",
+      "amount": 4999.68,
+      "balanceAfter": 10499.77,
+      "description": "Cash Deposit",
+      "status": "SUCCESS",
+      "transactionDate": "2026-11-24T18:05:14.066Z",
+      "id": 2
+    },
+    {
+      "customerId": "1",
+      "accountNumber": "SB5542160852",
+      "customerName": "Sumit",
+      "type": "WITHDRAWAL",
+      "amount": 5000,
+      "balanceAfter": 5499.77,
+      "description": "Other",
+      "status": "SUCCESS",
+      "transactionDate": "2026-11-24T18:17:01.441Z",
+      "id": 3
+    },
+    {
+      "customerId": "2",
+      "accountNumber": "SB5585540176",
+      "customerName": "abc",
+      "type": "DEPOSIT",
+      "amount": 500000,
+      "balanceAfter": 500050,
+      "description": "Cash Deposit",
+      "status": "SUCCESS",
+      "transactionDate": "2026-11-25T05:50:03.552Z",
+      "id": 4
+    },
+    {
+      "customerId": "2",
+      "accountNumber": "SB5585540176",
+      "customerName": "abc",
+      "type": "DEPOSIT",
+      "amount": 500000,
+      "balanceAfter": 1000050,
+      "description": "Cash Deposit",
+      "status": "SUCCESS",
+      "transactionDate": "2026-11-25T05:50:14.993Z",
+      "id": 5
+    },
+    {
+      "customerId": "2",
+      "accountNumber": "SB5585540176",
+      "customerName": "abc",
+      "type": "WITHDRAWAL",
+      "amount": 10,
+      "balanceAfter": 1000040,
+      "description": "Cash Withdrawal",
+      "status": "SUCCESS",
+      "transactionDate": "2026-11-25T05:50:31.821Z",
+      "id": 6
+    },
+    {
+      "customerId": "2",
+      "accountNumber": "SB5585540176",
+      "customerName": "abc",
+      "type": "WITHDRAWAL",
+      "amount": 500,
+      "balanceAfter": 999540,
+      "description": "ATM Withdrawal",
+      "status": "SUCCESS",
+      "transactionDate": "2026-11-25T05:50:41.290Z",
+      "id": 7
+    }
+  ],
+  "profileRequests": [
+    {
+      "customerId": "1",
+      "customerName": "Sumit",
+      "accountNumber": "SB5542160852",
+      "requestedChanges": {
+        "fullName": "ABC"
+      },
+      "reason": "Just",
+      "status": "REJECTED",
+      "requestedAt": "2026-11-24T18:13:47.526Z",
+      "reviewedAt": "2026-11-24T18:42:27.534Z",
+      "adminRemark": "No Need To Change Name",
+      "id": 1
+    },
+    {
+      "customerId": "2",
+      "customerName": "abc",
+      "accountNumber": "SB5585540176",
+      "requestedChanges": {
+        "fullName": "abcd"
+      },
+      "reason": "Change my name to abcd",
+      "status": "APPROVED",
+      "requestedAt": "2026-11-25T05:49:23.233Z",
+      "reviewedAt": "2026-11-25T05:53:19.833Z",
+      "adminRemark": "Profile changes approved by administrator.",
+      "id": 2
+    }
+  ],
+  "admins": [
+    {
+      "id": "1",
+      "fullName": "SecureBank Administrator",
+      "email": "admin@securebank.com",
+      "password": "Sumit@123",
+      "role": "ADMIN",
+      "status": "ACTIVE"
+    }
+  ]
+}

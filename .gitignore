@@ -1,0 +1,9 @@
+BankSystemFrontend/node_modules/
+BankSystemFrontend/dist/
+BankSystemBackend/target/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
